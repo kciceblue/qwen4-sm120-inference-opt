@@ -1,0 +1,12 @@
+*.gguf
+*.bin
+*.npz
+*.log
+*.jsonl
+*.csv
+build/
+out/
+dist/
+__pycache__/
+.venv/
+.DS_Store
